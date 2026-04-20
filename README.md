@@ -6,9 +6,49 @@ Dive into the neon-lit streets in **NEON OVERDRIVE** - a fast-paced arcade racin
 
 ---
 
-## 🎮 Gameplay Preview
+## 🎮 Game Preview
 
+<img src="preview.svg" alt="Game Preview" width="400"/>
+
+---
+
+## 🚀 Quick Start
+
+```bash
+docker compose up -d
+# Open http://localhost:3080
+```
+
+---
+
+## 🎮 Gameplay Screens
+
+### Start Screen
 <img src="screenshots/start.svg" alt="Start Screen" width="300"/>
+
+### Gameplay
+<img src="screenshots/gameplay.svg" alt="Gameplay" width="300"/>
+
+### Game Over
+<img src="screenshots/gameover.svg" alt="Game Over" width="300"/>
+
+---
+
+## 🚗 Car Types & Power-ups
+
+<img src="screenshots/cars.svg" alt="Car Types and Power-ups" width="400"/>
+
+---
+
+## 🕹️ Controls
+
+<img src="screenshots/controls.svg" alt="Controls" width="400"/>
+
+---
+
+## 🛠️ Tech Stack
+
+<img src="screenshots/tech.svg" alt="Tech Stack" width="400"/>
 
 ---
 
@@ -29,17 +69,15 @@ Dive into the neon-lit streets in **NEON OVERDRIVE** - a fast-paced arcade racin
 | 🚀 | Missile | Clears the road |
 
 ### 🎮 Gameplay Features
-```javascript
-✓ 3-lane racing system
-✓ Boost mechanic with visual meter  
-✓ Level progression (every 1000m)
-✓ Distance tracking
-✓ High score persistence (SQLite)
-✓ Combo system for passes
-✓ Mobile touch controls
-✓ Particle effects
-✓ Explosion animations
-```
+- ✅ 3-lane racing system
+- ✅ Boost mechanic with visual meter  
+- ✅ Level progression (every 1000m)
+- ✅ Distance tracking
+- ✅ High score persistence (SQLite)
+- ✅ Combo system for passes
+- ✅ Mobile touch controls
+- ✅ Particle effects
+- ✅ Explosion animations
 
 ---
 
@@ -54,12 +92,8 @@ Dive into the neon-lit streets in **NEON OVERDRIVE** - a fast-paced arcade racin
 | `ESC` | Pause |
 
 ### Mobile 📱
-```
-┌─────────────────────────────┐
-│  ◄  │   ⚡   │  ►         │
-│LEFT │ BOOST │ RIGHT       │
-└─────────────────────────────┘
-```
+- Use on-screen buttons at bottom
+- Tap boost button for nitro
 
 ---
 
@@ -79,13 +113,10 @@ Dive into the neon-lit streets in **NEON OVERDRIVE** - a fast-paced arcade racin
 ### Using Docker Compose 🐳
 
 ```bash
-# Clone or navigate to project
-cd racecar-game
-
 # Build and start
 docker compose up --build -d
 
-# Access the game 🎮
+# Access the game
 open http://localhost:3080
 
 # Stop when done
@@ -118,7 +149,7 @@ http://localhost:3080
 
 ---
 
-## 🎨 Visual Style
+## 🎨 Color Palette
 
 ```
 ╔════════════════════════════════════╗
@@ -126,10 +157,10 @@ http://localhost:3080
 ╠═════════════════════════════════╣
 ║  Cyan   #00f3ff  ██████████    ║
 ║  Pink   #ff00ff  ██████████    ║
-║  Purple #9d00ff  ██████████  ║
+║  Purple #9d00ff  ██████████   ║
 ║  Red    #ff2a6d  ██████████   ║
 ║  Yellow #f7ff00  ██████████   ║
-╚════════════════════════════════╝
+╚═══════════════���════════════════════╝
 ```
 
 ---
@@ -138,19 +169,22 @@ http://localhost:3080
 
 ```
 racecar-game/
-├── 📄 index.html          # Main HTML
-├── 🎨 style.css           # All styles
-├── 📜 script.js          # Game logic
-├── 🖥️ server.js          # Express server
-├── 📦 package.json       # Dependencies
-├── 🐳 Dockerfile          # Docker image
+├── 📄 index.html
+├── 🎨 style.css
+├── 📜 script.js
+├── 🖥️ server.js
+├── 📦 package.json
+├── 🐳 Dockerfile
 ├── 📋 docker-compose.yml
-├── 🗄️ README.md          # This file
-├── 🎬 preview.svg         # Preview image
-└── 📁 screenshots/       # Game images
-    ├── 📷 start.svg
-    ├── 📷 gameplay.svg
-    └── 📷 gameover.svg
+├── 🗄️ README.md
+├── 🎬 preview.svg
+└── 📁 screenshots/
+    ├── start.svg
+    ├── gameplay.svg
+    ├── gameover.svg
+    ├── cars.svg
+    ├── controls.svg
+    └── tech.svg
 ```
 
 ---
@@ -159,7 +193,7 @@ racecar-game/
 
 ```http
 GET    /api/highscores     # Get top 10 scores
-POST   /api/highscores    # Save new score
+POST   /api/highscores  # Save new score
 ```
 
 ---
@@ -179,32 +213,23 @@ POST   /api/highscores    # Save new score
 
 ## 🤝 Contributing
 
-1. Fork the repo
-2. Create your feature branch  
-3. Make it awesome! 💫
-4. Submit a PR
+Feel free to fork and enhance! 🎉
 
 ---
 
 ## 📄 License
 
-MIT License - Go wild! 🎉
+MIT License
 
 ---
 
-## 🏁 Credits
-
-Created with ❤️ by Gaming Enthusiast
+**Let's Race! 🏎️💨**
 
 ```
-🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁
+🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁
 🏁                                      🏁
 🏁    N E O N   O V E R D R I V E        🏁
 🏁                                      🏁
 🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁🏁
        🏆 RACE TO VICTORY! 🏆
 ```
-
----
-
-**Let's Race! 🏎️💨**

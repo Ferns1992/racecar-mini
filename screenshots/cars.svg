@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0a0a12"/>
+  
+  <!-- Sport Car (Red) -->
+  <g transform="translate(50, 30)">
+    <rect x="0" y="0" width="50" height="35" rx="8" fill="#ff2a6d"/>
+    <rect x="3" y="5" width="44" height="12" rx="5" fill="#ff2a6d"/>
+    <rect x="5" y="18" width="40" height="10" rx="2" fill="#1a1a3e"/>
+    <rect x="3" y="30" width="10" height="4" fill="#ffff00"/>
+    <rect x="37" y="30" width="10" height="4" fill="#ffff00"/>
+    <text x="25" y="55" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Sport</text>
+  </g>
+  
+  <!-- Supercar (Purple) -->
+  <g transform="translate(150, 30)">
+    <rect x="0" y="0" width="50" height="35" rx="5" fill="#9d00ff"/>
+    <rect x="5" y="3" width="40" height="15" rx="8" fill="#9d00ff"/>
+    <rect x="5" y="20" width="40" height="10" rx="2" fill="#1a1a3e"/>
+    <rect x="3" y="30" width="10" height="4" fill="#ffff00"/>
+    <rect x="37" y="30" width="10" height="4" fill="#ffff00"/>
+    <text x="25" y="55" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Supercar</text>
+  </g>
+  
+  <!-- Muscle (Black) -->
+  <g transform="translate(250, 30)">
+    <rect x="0" y="0" width="50" height="35" rx="5" fill="#333"/>
+    <rect x="3" y="5" width="44" height="15" rx="5" fill="#333"/>
+    <rect x="5" y="20" width="40" height="10" rx="2" fill="#1a1a3e"/>
+    <rect x="3" y="30" width="10" height="4" fill="#ff0000"/>
+    <rect x="37" y="30" width="10" height="4" fill="#ff0000"/>
+    <text x="25" y="55" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Muscle</text>
+  </g>
+  
+  <!-- F1 (White) -->
+  <g transform="translate(350, 30)">
+    <rect x="0" y="0" width="50" height="35" rx="5" fill="#fff"/>
+    <rect x="5" y="5" width="40" height="15" rx="3" fill="#fff"/>
+    <rect x="8" y="22" width="34" height="8" rx="2" fill="#1a1a3e"/>
+    <rect x="3" y="30" width="10" height="4" fill="#00f3ff"/>
+    <rect x="37" y="30" width="10" height="4" fill="#ff0000"/>
+    <text x="25" y="55" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">F1</text>
+  </g>
+  
+  <!-- Powerups -->
+  <g transform="translate(80, 120)">
+    <circle cx="20" cy="20" r="15" fill="#f7ff00"/>
+    <text x="20" y="25" text-anchor="middle" font-size="16">⚡</text>
+    <text x="20" y="55" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Boost</text>
+  </g>
+  
+  <g transform="translate(180, 120)">
+    <circle cx="20" cy="20" r="15" fill="#00f3ff"/>
+    <text x="20" y="25" text-anchor="middle" font-size="16">🛡️</text>
+    <text x="20" y="55" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Shield</text>
+  </g>
+  
+  <g transform="translate(280, 120)">
+    <circle cx="20" cy="20" r="15" fill="#f7ff00"/>
+    <text x="20" y="25" text-anchor="middle" font-size="16">💰</text>
+    <text x="20" y="55" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Coin</text>
+  </g>
+  
+  <g transform="translate(380, 120)">
+    <circle cx="20" cy="20" r="15" fill="#ff2a6d"/>
+    <text x="20" y="25" text-anchor="middle" font-size="16">🚀</text>
+    <text x="20" y="55" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Missile</text>
+  </g>
+  
+  <!-- Enemy Cars -->
+  <g transform="translate(80, 220)">
+    <rect x="0" y="0" width="40" height="30" rx="5" fill="#3366ff"/>
+    <rect x="3" y="8" width="34" height="10" rx="2" fill="#1a1a3e"/>
+    <text x="20" y="50" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Enemy</text>
+  </g>
+  
+  <g transform="translate(180, 220)">
+    <rect x="0" y="0" width="45" height="30" rx="3" fill="#444"/>
+    <rect x="3" y="5" width="39" height="10" rx="2" fill="#222"/>
+    <text x="22" y="50" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Truck</text>
+  </g>
+  
+  <g transform="translate(280, 220)">
+    <rect x="0" y="0" width="50" height="20" rx="2" fill="#fff"/>
+    <circle cx="12" cy="10" r="4" fill="#0066ff"/>
+    <circle cx="38" cy="10" r="4" fill="#ff0000"/>
+    <text x="25" y="50" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Police</text>
+  </g>
+  
+  <g transform="translate(350, 220)">
+    <rect x="0" y="0" width="40" height="20" rx="2" fill="url(#barrier)"/>
+    <defs>
+      <pattern id="barrier" width="10" height="10" patternUnits="userSpaceOnUse">
+        <rect width="5" height="10" fill="#ff6600"/>
+        <rect x="5" width="5" height="10" fill="#000"/>
+      </pattern>
+    </defs>
+    <text x="20" y="50" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">Barrier</text>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="285" text-anchor="middle" font-family="Arial" font-size="12" fill="#666">CAR TYPES & POWER-UPS</text>
+</svg>
