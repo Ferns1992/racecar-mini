@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="700" viewBox="0 0 400 700">
+  <rect width="400" height="700" fill="#0a0a12" opacity="0.95"/>
+  
+  <text x="200" y="200" text-anchor="middle" font-family="Arial" font-size="52" font-weight="bold" fill="#ff2a6d">WRECKED</text>
+  
+  <rect x="80" y="300" width="240" height="120" fill="none" stroke="rgba(0,243,255,0.2)" stroke-width="1"/>
+  
+  <text x="120" y="340" font-family="Arial" font-size="16" fill="#888">SCORE</text>
+  <text x="280" y="340" font-family="Arial" font-size="20" fill="#00f3ff">12,450</text>
+  
+  <text x="120" y="380" font-family="Arial" font-size="16" fill="#888">DISTANCE</text>
+  <text x="280" y="380" font-family="Arial" font-size="20" fill="#fff">2,450m</text>
+  
+  <text x="120" y="420" font-family="Arial" font-size="16" fill="#888">BEST</text>
+  <text x="280" y="420" font-family="Arial" font-size="20" fill="#ff00ff">15,000</text>
+  
+  <rect x="120" y="500" width="160" height="45" fill="none" stroke="#00f3ff" stroke-width="2" rx="5"/>
+  <text x="200" y="530" text-anchor="middle" font-family="Arial" font-size="16" fill="#00f3ff">RACE AGAIN</text>
+</svg>

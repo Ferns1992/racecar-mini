@@ -1,0 +1,13 @@
+services:
+  race-game:
+    build: .
+    ports:
+      - "3080:3080"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - highscores_data:/app/highscores.db
+    restart: unless-stopped
+
+volumes:
+  highscores_data:
